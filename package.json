@@ -1,0 +1,24 @@
+{
+  "name": "savage-movie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SAVAGE 2nd Anniversary thanks teaser (Remotion + GLSL)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Teaser out/savage-2nd-aniv-teaser.mp4",
+    "still": "remotion still Teaser out/still.png",
+    "logo": "remotion still LogoMark public/logo-mark.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

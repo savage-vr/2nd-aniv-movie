@@ -1,0 +1,5 @@
+node_modules
+out
+public/slide
+public/flyer
+.DS_Store

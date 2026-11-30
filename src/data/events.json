@@ -1,0 +1,1159 @@
+{
+ "events": [
+  {
+   "name": "SAVAGE Vol.1",
+   "date": "2024-11-12",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Lazi",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.2",
+   "date": "2024-12-16",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "AuroRangia",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "わヴぇふぃる",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Lagita",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.3",
+   "date": "2025-01-22",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "monoton",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "MeltyPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Fallen-Angel_R-K",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Lagita",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.4",
+   "date": "2025-02-13",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.5",
+   "date": "2025-04-09",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "610",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Spring Edition",
+   "date": "2025-04-23",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "七草くりむ",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Lagita",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "切り昆布",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.7",
+   "date": "2025-05-21",
+   "cast": [
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "切り昆布",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE #injellycore Edition",
+   "date": "2025-06-14",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Noshahr",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Vol.9",
+   "date": "2025-06-26",
+   "cast": [
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.10",
+   "date": "2025-07-10",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.11",
+   "date": "2025-07-24",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.12",
+   "date": "2025-08-06",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Kaonasy1000",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE 8/32 LOCKED SUMMER Edition",
+   "date": "2025-08-31",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "みや",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "切り昆布",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.14",
+   "date": "2025-10-04",
+   "cast": [
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Kaonasy1000",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "みや",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE 1 Year Anniversary Day 1",
+   "date": "2025-11-21",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Fradol",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Mano.Hsmt",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE 1 Year Anniversary Day 2",
+   "date": "2025-11-22",
+   "cast": [
+    {
+     "name": "fuji_Glicine",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Lazi",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Lagita",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Tatsu",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.16",
+   "date": "2025-12-18",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Noshahr",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.17",
+   "date": "2026-01-29",
+   "cast": [
+    {
+     "name": "段ぼーる",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "pikka",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Shiorii",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE Winter Edition",
+   "date": "2026-02-26",
+   "cast": [
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Noi",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "みや",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Tatsu",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.20",
+   "date": "2026-03-29",
+   "cast": [
+    {
+     "name": "nomecore",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Enma",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ",
+      "VJ"
+     ]
+    },
+    {
+     "name": "Redmond",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE PETRICHOR EDITION",
+   "date": "2026-06-10",
+   "cast": [
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "TOMTOM-TO",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Celken",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Mano.Hsmt",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.23",
+   "date": "2026-07-09",
+   "cast": [
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "mawaru mahiwaru",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.24",
+   "date": "2026-07-30",
+   "cast": [
+    {
+     "name": "Noshahr",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Shiorii",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "misumi",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE LOCKED SUMMER Edition RECALL",
+   "date": "2026-08-31",
+   "cast": [
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "monoton",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "yuccue",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Noi",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Tatsu",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.26",
+   "date": "2026-10-08",
+   "cast": [
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Izena",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "nomecore",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE wave.27",
+   "date": "2026-11-23",
+   "cast": [
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Izena",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "nomecore",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "misumi",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SAVAGE 2nd year Aniv.",
+   "date": "2026-12-10",
+   "cast": [
+    {
+     "name": "Izena",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "RoastPotato",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "torikyatt",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "piqLessss",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "melocilde",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "Lazi",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "bonsai",
+     "roles": [
+      "DJ"
+     ]
+    },
+    {
+     "name": "sichemaniac",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Noi",
+     "roles": [
+      "VJ"
+     ]
+    },
+    {
+     "name": "Mano.Hsmt",
+     "roles": [
+      "VJ"
+     ]
+    }
+   ]
+  }
+ ],
+ "artists": [
+  "melocilde",
+  "RoastPotato",
+  "bonsai",
+  "piqLessss",
+  "sichemaniac",
+  "fuji_Glicine",
+  "torikyatt",
+  "Lagita",
+  "Izena",
+  "Lazi",
+  "Mano.Hsmt",
+  "Noi",
+  "Noshahr",
+  "Tatsu",
+  "nomecore",
+  "みや",
+  "切り昆布",
+  "Kaonasy1000",
+  "Shiorii",
+  "misumi",
+  "monoton",
+  "610",
+  "AuroRangia",
+  "Celken",
+  "Enma",
+  "Fallen-Angel_R-K",
+  "Fradol",
+  "MeltyPotato",
+  "Redmond",
+  "TOMTOM-TO",
+  "mawaru mahiwaru",
+  "pikka",
+  "yuccue",
+  "わヴぇふぃる",
+  "七草くりむ",
+  "段ぼーる"
+ ]
+}
