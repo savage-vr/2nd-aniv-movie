@@ -45,7 +45,7 @@ export const Outro: React.FC = () => {
             <div style={{fontFamily: MONO, fontSize: 28, letterSpacing: '0.3em', color: MUTED}}>NEXT — VRCHAT</div>
           </Fade>
           <Fade frame={f} at={5}>
-            <div style={{fontFamily: SERIF, fontSize: 90, lineHeight: 1.08, color: FG, whiteSpace: 'nowrap'}}>
+            <div style={{fontFamily: SERIF, fontSize: 78, lineHeight: 1.08, color: FG, whiteSpace: 'nowrap'}}>
               {aniv.name}
             </div>
           </Fade>

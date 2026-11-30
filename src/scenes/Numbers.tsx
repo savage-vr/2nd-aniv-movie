@@ -87,7 +87,7 @@ export const Numbers: React.FC = () => {
       >
         <div style={{display: 'flex', flexDirection: 'column', gap: 6, flex: '0 0 auto'}}>
           <Stat frame={f} at={0} value={2} label="YEARS" sub="SINCE 2024.11.12" />
-          <Stat frame={f} at={BEAT} value={data.events.length} label="EVENTS" sub="VOL.1 → 2ND ANIV." />
+          <Stat frame={f} at={BEAT} value={data.events.length} label="EVENTS" sub="VOL.1 → 2ND ANNIVERSARY" />
           <Stat frame={f} at={BEAT * 2} value={data.artists.length} label="ARTISTS" sub="DJ / VJ" />
         </div>
         <div style={{flex: 1, display: 'flex', flexDirection: 'column', gap: 26, alignItems: 'flex-end'}}>
